@@ -378,3 +378,22 @@
 [2026-12-03 01:21:31] git push: and the repository exists.
 [2026-12-03 01:21:31] ERROR: git push failed with exit code 128
 [2026-12-04 04:53:28] === Run started ===
+[2026-12-04 04:53:29] git add: warning: in the working copy of 'MidtermTraining/Training/main.c', LF will be replaced by CRLF the next time Git touches it
+[2026-12-04 04:53:29] git commit: [main d561f71] Auto-backup: 2026-12-04 04:53
+[2026-12-04 04:53:29] git commit:  10 files changed, 436 insertions(+), 21 deletions(-)
+[2026-12-04 04:53:29] git commit:  create mode 100644 Exercises/Exercise6/.idea/.gitignore
+[2026-12-04 04:53:29] git commit:  create mode 100644 Exercises/Exercise6/.idea/Exercise6.iml
+[2026-12-04 04:53:29] git commit:  create mode 100644 Exercises/Exercise6/.idea/editor.xml
+[2026-12-04 04:53:29] git commit:  create mode 100644 Exercises/Exercise6/.idea/misc.xml
+[2026-12-04 04:53:29] git commit:  create mode 100644 Exercises/Exercise6/.idea/modules.xml
+[2026-12-04 04:53:29] git commit:  create mode 100644 Exercises/Exercise6/.idea/vcs.xml
+[2026-12-04 04:53:29] git commit:  create mode 100644 Exercises/Exercise6/CMakeLists.txt
+[2026-12-04 04:53:29] git commit:  create mode 100644 Exercises/Exercise6/main.c
+[2026-12-04 08:14:41] git push: Read from remote host github.com: Connection reset by peer
+[2026-12-04 08:14:45] git push: client_loop: send disconnect: Connection reset by peer
+[2026-12-04 08:14:56] git push: fatal: Could not read from remote repository.
+[2026-12-04 08:14:58] git push: System.Management.Automation.RemoteException
+[2026-12-04 08:15:00] git push: Please make sure you have the correct access rights
+[2026-12-04 08:15:00] git push: and the repository exists.
+[2026-12-04 08:15:00] ERROR: git push failed with exit code 128
+[2026-12-05 00:34:11] === Run started ===
