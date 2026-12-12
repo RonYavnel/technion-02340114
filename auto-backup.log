@@ -451,3 +451,27 @@
 [2026-12-10 23:00:03] Committed and pushed successfully.
 [2026-12-10 23:00:03] === Run finished OK ===
 [2026-12-12 00:31:48] === Run started ===
+[2026-12-12 00:31:49] git add: warning: in the working copy of 'Homework/HW3/CMakeLists.txt', LF will be replaced by CRLF the next time Git touches it
+[2026-12-12 00:31:49] git add: warning: in the working copy of 'Homework/HW3/hw3q2w2026.c', LF will be replaced by CRLF the next time Git touches it
+[2026-12-12 00:31:49] git add: warning: in the working copy of 'Homework/HW3/hw3q3w2026.c', LF will be replaced by CRLF the next time Git touches it
+[2026-12-12 00:31:49] git add: warning: in the working copy of 'Homework/HW3/main.c', LF will be replaced by CRLF the next time Git touches it
+[2026-12-12 00:31:49] git commit: [main cb91bb9] Auto-backup: 2026-12-12 00:31
+[2026-12-12 00:31:49] git commit:  12 files changed, 280 insertions(+)
+[2026-12-12 00:31:49] git commit:  create mode 100644 Homework/HW3/.idea/.gitignore
+[2026-12-12 00:31:49] git commit:  create mode 100644 Homework/HW3/CMakeLists.txt
+[2026-12-12 00:31:49] git commit:  create mode 100644 Homework/HW3/hw3q1w2026.c
+[2026-12-12 00:31:49] git commit:  create mode 100644 Homework/HW3/hw3q2w2026.c
+[2026-12-12 00:31:49] git commit:  create mode 100644 Homework/HW3/hw3q3w2026.c
+[2026-12-12 00:31:49] git commit:  create mode 100644 Homework/HW3/main.c
+[2026-12-12 00:31:49] git commit:  create mode 100644 Lessons/Lesson6/.idea/Lesson6.iml
+[2026-12-12 00:31:49] git commit:  create mode 100644 Lessons/Lesson6/.idea/editor.xml
+[2026-12-12 00:31:49] git commit:  create mode 100644 Lessons/Lesson6/.idea/misc.xml
+[2026-12-12 00:31:49] git commit:  create mode 100644 Lessons/Lesson6/.idea/modules.xml
+[2026-12-12 00:31:49] git commit:  create mode 100644 Lessons/Lesson6/.idea/vcs.xml
+[2026-12-12 00:31:49] git push: ssh: Could not resolve hostname github.com: Name or service not known
+[2026-12-12 00:31:49] git push: fatal: Could not read from remote repository.
+[2026-12-12 00:31:49] git push: System.Management.Automation.RemoteException
+[2026-12-12 00:31:49] git push: Please make sure you have the correct access rights
+[2026-12-12 00:31:49] git push: and the repository exists.
+[2026-12-12 00:31:49] ERROR: git push failed with exit code 128
+[2026-12-12 22:14:27] === Run started ===
