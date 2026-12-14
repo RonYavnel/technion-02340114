@@ -39,26 +39,33 @@ int main(void)
 
 void gravitize_one_column(int board[][MAX_SIZE], int rows, int col) {
 
+    // the function "gravitizes" one column
+    // initialize two pointers:
+    // place_saver for last available place (0)
+    // reader for reading each value in column
     int place_saver = rows - 1, reader = rows - 1;
+    // read the values of the column from the end to the beginning
     for (; reader >= 0; reader--) {
-        if (board[reader][col] != 0) {
-            if (board[reader][col] == -1) {
-                place_saver = reader - 1;
-            } else {
-                board[place_saver][col] = board[reader][col];
-                if (place_saver != reader) {
-                    board[reader][col] = 0;
-                }
-                while (board[place_saver][col] != 0) {
-                    place_saver--;
-                }
+        // if we reach a shelf - we must move the place saver further
+        if (board[reader][col] == -1) {
+            place_saver = reader - 1;
+        } else if (board[reader][col] != 0) {
+            // if the reader value is not 0 and not -1 - put it in the
+            // correct spot
+            board[place_saver][col] = board[reader][col];
+            // if moved properly - mark the new empty spot as 0
+            if (place_saver != reader) {
+                board[reader][col] = 0;
             }
+            // move place saver forward
+            place_saver--;
         }
     }
 }
 
 void apply_gravity(int board[][MAX_SIZE], int rows, int cols)
 {
+    // apply gravitize_one_column function for each column in board
     for (int col = 0; col < cols; col++) {
         gravitize_one_column(board, rows, col);
     }

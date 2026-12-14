@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <stdbool.h>
 
 #define N 100
 
@@ -30,9 +31,28 @@ int main(void) {
     return 0;
 }
 
-void secret_code(int code[], int n) {
-    // TODO: Complete the function
-    // You may use helper functions!
+void copy_completors_to_hist(int code[], int hist[], int n) {
+    // fill the histogram by advancing the count of the completers to N
+    // of each number
+    for (int i = 0; i < n; i++) {
+        hist[N-code[i]]++;
+    }
+}
 
-    return;
+void secret_code(int code[], int n) {
+    // create a histogram of of the appearances from 0 to N (inclusive)
+    int hist_of_completors[N+1] = {0};
+
+    // copy the count of the completers to the histogram
+    copy_completors_to_hist(code, hist_of_completors, n);
+
+    // iterate over the code and override it by each completor, while advancing
+    // the counter
+    int i = 0;
+    for (int j = 0; j < N+1; j++) {
+        for (int k = 0; k < hist_of_completors[j]; k++) {
+            code[i] = j;
+            i++;
+        }
+    }
 }
