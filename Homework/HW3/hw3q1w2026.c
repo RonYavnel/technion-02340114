@@ -59,8 +59,7 @@ void gravitize_one_column(int board[][MAX_SIZE], int rows, int col) {
 
 void apply_gravity(int board[][MAX_SIZE], int rows, int cols)
 {
-    // TODO: Complete the function
-    // You may use helper functions!
-
-    return;
+    for (int col = 0; col < cols; col++) {
+        gravitize_one_column(board, rows, col);
+    }
 }
