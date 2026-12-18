@@ -527,3 +527,20 @@
 [2026-12-17 01:21:28] Committed and pushed successfully.
 [2026-12-17 01:21:28] === Run finished OK ===
 [2026-12-17 22:21:12] === Run started ===
+[2026-12-17 22:21:12] git add: warning: in the working copy of 'Exercises/Exercise7/CMakeLists.txt', LF will be replaced by CRLF the next time Git touches it
+[2026-12-17 22:21:12] git add: warning: in the working copy of 'Exercises/Exercise7/main.c', LF will be replaced by CRLF the next time Git touches it
+[2026-12-17 22:21:13] git commit: [main 704f52b] Auto-backup: 2026-12-17 22:21
+[2026-12-17 22:21:13] git commit:  9 files changed, 169 insertions(+)
+[2026-12-17 22:21:13] git commit:  create mode 100644 Exercises/Exercise7/.idea/.gitignore
+[2026-12-17 22:21:13] git commit:  create mode 100644 Exercises/Exercise7/.idea/Exercise7.iml
+[2026-12-17 22:21:13] git commit:  create mode 100644 Exercises/Exercise7/.idea/editor.xml
+[2026-12-17 22:21:13] git commit:  create mode 100644 Exercises/Exercise7/.idea/misc.xml
+[2026-12-17 22:21:13] git commit:  create mode 100644 Exercises/Exercise7/.idea/modules.xml
+[2026-12-17 22:21:13] git commit:  create mode 100644 Exercises/Exercise7/.idea/vcs.xml
+[2026-12-17 22:21:13] git commit:  create mode 100644 Exercises/Exercise7/CMakeLists.txt
+[2026-12-17 22:21:13] git commit:  create mode 100644 Exercises/Exercise7/main.c
+[2026-12-17 22:21:16] git push: To github-autobackup:RonYavnel/technion-02340114.git
+[2026-12-17 22:21:16] git push:    6b9464b..704f52b  main -> main
+[2026-12-17 22:21:16] Committed and pushed successfully.
+[2026-12-17 22:21:16] === Run finished OK ===
+[2026-12-18 22:29:45] === Run started ===
