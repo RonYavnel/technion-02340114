@@ -636,3 +636,20 @@
 [2026-12-27 22:47:48] Committed and pushed successfully.
 [2026-12-27 22:47:48] === Run finished OK ===
 [2026-12-29 01:21:36] === Run started ===
+[2026-12-29 01:21:36] git add: warning: in the working copy of 'Lessons/Lesson9/CMakeLists.txt', LF will be replaced by CRLF the next time Git touches it
+[2026-12-29 01:21:36] git add: warning: in the working copy of 'Lessons/Lesson9/main.c', LF will be replaced by CRLF the next time Git touches it
+[2026-12-29 01:21:36] git commit: [main bd578b8] Auto-backup: 2026-12-29 01:21
+[2026-12-29 01:21:36] git commit:  9 files changed, 153 insertions(+)
+[2026-12-29 01:21:36] git commit:  create mode 100644 Lessons/Lesson9/.idea/.gitignore
+[2026-12-29 01:21:36] git commit:  create mode 100644 Lessons/Lesson9/.idea/Lesson9.iml
+[2026-12-29 01:21:36] git commit:  create mode 100644 Lessons/Lesson9/.idea/editor.xml
+[2026-12-29 01:21:36] git commit:  create mode 100644 Lessons/Lesson9/.idea/misc.xml
+[2026-12-29 01:21:36] git commit:  create mode 100644 Lessons/Lesson9/.idea/modules.xml
+[2026-12-29 01:21:37] git commit:  create mode 100644 Lessons/Lesson9/.idea/vcs.xml
+[2026-12-29 01:21:37] git commit:  create mode 100644 Lessons/Lesson9/CMakeLists.txt
+[2026-12-29 01:21:37] git commit:  create mode 100644 Lessons/Lesson9/main.c
+[2026-12-29 01:21:40] git push: To github-autobackup:RonYavnel/technion-02340114.git
+[2026-12-29 01:21:40] git push:    a0cc5b7..bd578b8  main -> main
+[2026-12-29 01:21:40] Committed and pushed successfully.
+[2026-12-29 01:21:40] === Run finished OK ===
+[2026-12-30 01:21:09] === Run started ===
